@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+dbt_cambio/target/
+dbt_cambio/logs/
+dbt_cambio/dbt_packages/
+logs/
+saida/
+.env
+dbt_cambio/.user.yml

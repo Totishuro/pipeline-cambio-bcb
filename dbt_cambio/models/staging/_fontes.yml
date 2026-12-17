@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: bruto
+    schema: bruto
+    tables:
+      - name: ptax_boletins
+        description: Boletins da PTAX como vieram da API do Banco Central, um por moeda, horário e tipo.

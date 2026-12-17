@@ -1,0 +1,14 @@
+version: 2
+models:
+  - name: stg_ptax_boletins
+    columns:
+      - name: moeda
+        tests:
+          - not_null
+          - relationships:
+              to: ref('moedas')
+              field: moeda
+      - name: data
+        tests: [not_null]
+      - name: cotacao_venda
+        tests: [not_null]

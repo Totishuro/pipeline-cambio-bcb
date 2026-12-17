@@ -1,0 +1,22 @@
+[project]
+name = "pipeline-cambio-bcb"
+version = "0.1.0"
+description = "Pipeline de dados com a PTAX do Banco Central: API pública, Postgres, transformações em dbt e painel."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Leonardo Alves" }]
+dependencies = ["psycopg[binary]>=3.1", "dbt-postgres>=1.8,<2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["pipeline"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

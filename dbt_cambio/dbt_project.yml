@@ -1,0 +1,23 @@
+name: cambio
+version: "1.0.0"
+profile: cambio
+model-paths: ["models"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+clean-targets: ["target", "logs"]
+
+models:
+  cambio:
+    staging:
+      +schema: staging
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table
+
+seeds:
+  cambio:
+    +schema: staging
+
+flags:
+  send_anonymous_usage_stats: false

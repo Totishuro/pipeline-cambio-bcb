@@ -1,0 +1,14 @@
+version: 2
+models:
+  - name: fct_cotacao_diaria
+    description: PTAX de fechamento por moeda e dia útil, com faixa do dia e média móvel de 21 dias.
+    columns:
+      - name: ptax_venda
+        tests: [not_null]
+      - name: boletins
+        description: Quantos boletins o BC publicou no dia (normalmente 4).
+  - name: fct_cambio_mensal
+    description: Média, mínima, máxima, variação e volatilidade do mês por moeda.
+    columns:
+      - name: dias_uteis
+        tests: [not_null]
